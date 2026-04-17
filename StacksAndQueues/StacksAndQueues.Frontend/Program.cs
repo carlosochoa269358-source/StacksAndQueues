@@ -6,7 +6,7 @@ using System.ComponentModel.Design;
 //==========================================================================================
 using StacksAndQueues.Backend;
 
-var queue = new QueueUsingArray<string>(5);
+var queue = new Queue<string>();
 var option = string.Empty;
 
 do
